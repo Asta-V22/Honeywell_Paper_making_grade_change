@@ -1,0 +1,79 @@
+{
+  "outputSlides": [
+    {
+      "outputSlide": 1,
+      "sourceSlide": 2,
+      "narrativeRole": "title and submission metadata",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {"sourceElementId": "sh/x4r21kru", "action": "rewrite"},
+        {"sourceElementId": "sh/w3i1sfa9", "action": "rewrite"},
+        {"sourceElementId": "sh/b29kza94", "action": "rewrite"},
+        {"sourceElementId": "sh/a10jqpsj", "action": "rewrite"}
+      ]
+    },
+    {
+      "outputSlide": 2,
+      "sourceSlide": 3,
+      "narrativeRole": "proposed solution and novelty",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {"sourceElementId": "sh/c3ut0bud", "action": "rewrite"},
+        {"sourceElementId": "sh/b2ls76ds", "action": "rewrite"},
+        {"sourceElementId": "sh/pcjqtg36", "action": "rewrite"},
+        {"sourceElementId": "sh/obq90bml", "action": "rewrite"}
+      ]
+    },
+    {
+      "outputSlide": 3,
+      "sourceSlide": 4,
+      "narrativeRole": "technical approach",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {"sourceElementId": "sh/ud8fyt4z", "action": "rewrite"},
+        {"sourceElementId": "sh/sjad83id", "action": "rewrite"},
+        {"sourceElementId": "sh/sna103ap", "action": "rewrite"},
+        {"sourceElementId": "sh/doj29oba", "action": "rewrite"}
+      ]
+    },
+    {
+      "outputSlide": 4,
+      "sourceSlide": 5,
+      "narrativeRole": "feasibility and risk controls",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {"sourceElementId": "sh/y1g7ylcj", "action": "rewrite"},
+        {"sourceElementId": "sh/g7alsnu1", "action": "rewrite"},
+        {"sourceElementId": "sh/032tgr6d", "action": "rewrite"},
+        {"sourceElementId": "sh/l4bupwny", "action": "rewrite"}
+      ]
+    },
+    {
+      "outputSlide": 5,
+      "sourceSlide": 6,
+      "narrativeRole": "implemented artifacts and outcomes",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {"sourceElementId": "sh/1kj2p0ve", "action": "rewrite"},
+        {"sourceElementId": "sh/vq5cve1s", "action": "rewrite"},
+        {"sourceElementId": "sh/7m98ru9g", "action": "rewrite"},
+        {"sourceElementId": "sh/ml07i9sv", "action": "rewrite"}
+      ]
+    },
+    {
+      "outputSlide": 6,
+      "sourceSlide": 7,
+      "narrativeRole": "research and reference context",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {"sourceElementId": "sh/3i18ru10", "action": "rewrite"},
+        {"sourceElementId": "sh/5c7uxs3y", "action": "rewrite"},
+        {"sourceElementId": "sh/l0vuh0rm", "action": "rewrite"},
+        {"sourceElementId": "sh/kzmdova1", "action": "rewrite"}
+      ]
+    }
+  ],
+  "omittedSourceSlides": [
+    {"sourceSlide": 1, "reason": "Template instruction slide must be deleted for submission."}
+  ]
+}

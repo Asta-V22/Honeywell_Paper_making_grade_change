@@ -1,0 +1,5 @@
+Source template inventory: 7 slides. Slide 1 is the instruction slide and is intentionally omitted. Slides 2-7 are duplicated as the six allowed final slides.
+
+Template contract: preserve the white background, centered all-caps headers, original typeface, original font sizes, bullet style, footer, and slide number placeholders. Only the intended title/body text boxes are rewritten.
+
+No external assets or external quantitative claims are used. All technical metrics originate from this project's generated metrics.json and implementation documentation.

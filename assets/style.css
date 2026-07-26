@@ -1,0 +1,301 @@
+/* ═══════════════════════════════════════════════════════════
+   GRADE CHANGE INTELLIGENCE — Industrial Dark Theme
+   Inspired by Honeywell DCS/QCS control room aesthetics
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Global ── */
+.stApp {
+    background-color: #0a0f1a;
+    color: #e8e8e8;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #0d1420;
+    border-right: 1px solid #1a2a3a;
+}
+
+[data-testid="stSidebar"] .stMarkdown {
+    color: #c0c8d0;
+}
+
+/* ── Metric Cards ── */
+.metric-card {
+    background: linear-gradient(135deg, #1a2332 0%, #1f2d3d 100%);
+    border: 1px solid #2a3a4a;
+    border-radius: 12px;
+    padding: 1.2rem 1rem;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(255, 107, 53, 0.15);
+}
+
+.metric-label {
+    font-size: 0.8rem;
+    color: #8899aa;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+    font-family: 'Courier New', monospace;
+}
+
+.metric-value {
+    font-size: 2rem;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+}
+
+/* ── Navigation Cards ── */
+.nav-card {
+    background: linear-gradient(135deg, #1a2332 0%, #1f2d3d 100%);
+    border: 1px solid #2a3a4a;
+    border-radius: 12px;
+    padding: 1.5rem;
+    min-height: 180px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 107, 53, 0.12);
+    border-color: #ff6b35;
+}
+
+.nav-card h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+}
+
+.nav-card p {
+    color: #8899aa;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* ── Risk Level Badges ── */
+.risk-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-family: 'Courier New', monospace;
+}
+
+.risk-low {
+    background: rgba(0, 212, 170, 0.15);
+    color: #00d4aa;
+    border: 1px solid rgba(0, 212, 170, 0.3);
+}
+
+.risk-medium {
+    background: rgba(255, 165, 2, 0.15);
+    color: #ffa502;
+    border: 1px solid rgba(255, 165, 2, 0.3);
+}
+
+.risk-high {
+    background: rgba(255, 107, 53, 0.15);
+    color: #ff6b35;
+    border: 1px solid rgba(255, 107, 53, 0.3);
+}
+
+.risk-critical {
+    background: rgba(255, 71, 87, 0.2);
+    color: #ff4757;
+    border: 1px solid rgba(255, 71, 87, 0.4);
+    animation: pulse-red 2s infinite;
+}
+
+@keyframes pulse-red {
+    0%, 100% { box-shadow: 0 0 5px rgba(255, 71, 87, 0.3); }
+    50% { box-shadow: 0 0 15px rgba(255, 71, 87, 0.6); }
+}
+
+/* ── Recommendation Cards ── */
+.rec-card {
+    background: linear-gradient(135deg, #1a2332 0%, #1f2d3d 100%);
+    border: 1px solid #2a3a4a;
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.2s ease;
+}
+
+.rec-card:hover {
+    border-color: #ff6b35;
+}
+
+.rec-card .rec-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ff6b35;
+    margin-bottom: 0.5rem;
+}
+
+.rec-card .rec-detail {
+    font-size: 0.85rem;
+    color: #8899aa;
+    line-height: 1.6;
+}
+
+.rec-card .rec-confidence {
+    font-family: 'Courier New', monospace;
+    font-size: 0.8rem;
+}
+
+/* ── Source Tags ── */
+.source-tag {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-right: 0.3rem;
+}
+
+.source-shap {
+    background: rgba(52, 152, 219, 0.15);
+    color: #3498db;
+    border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.source-historical {
+    background: rgba(155, 89, 182, 0.15);
+    color: #9b59b6;
+    border: 1px solid rgba(155, 89, 182, 0.3);
+}
+
+.source-recipe {
+    background: rgba(0, 212, 170, 0.15);
+    color: #00d4aa;
+    border: 1px solid rgba(0, 212, 170, 0.3);
+}
+
+/* ── Warning Banner ── */
+.warning-banner {
+    background: linear-gradient(90deg, rgba(255, 71, 87, 0.1) 0%, rgba(255, 107, 53, 0.1) 100%);
+    border: 1px solid rgba(255, 71, 87, 0.3);
+    border-left: 4px solid #ff4757;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+}
+
+.warning-banner .warning-title {
+    color: #ff4757;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+}
+
+.warning-banner .warning-detail {
+    color: #c0c8d0;
+    font-size: 0.85rem;
+}
+
+/* ── KPI Mini Cards ── */
+.kpi-mini {
+    background: #1a2332;
+    border: 1px solid #2a3a4a;
+    border-radius: 8px;
+    padding: 0.8rem;
+    text-align: center;
+}
+
+.kpi-mini .kpi-label {
+    font-size: 0.65rem;
+    color: #667788;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.kpi-mini .kpi-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+}
+
+/* ── Novel Correlation Badge ── */
+.novel-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, rgba(255, 107, 53, 0.15) 0%, rgba(255, 165, 2, 0.15) 100%);
+    border: 1px solid rgba(255, 107, 53, 0.3);
+    border-radius: 6px;
+    padding: 0.6rem 1rem;
+    margin: 0.3rem 0;
+    width: 100%;
+}
+
+.novel-badge .novel-pair {
+    font-weight: 600;
+    color: #ff6b35;
+    font-size: 0.9rem;
+}
+
+.novel-badge .novel-detail {
+    color: #8899aa;
+    font-size: 0.75rem;
+    margin-top: 0.2rem;
+}
+
+/* ── Streamlit overrides ── */
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+/* Accept button */
+.stButton > button[kind="primary"] {
+    background-color: #00d4aa;
+    color: #0a0f1a;
+    border: none;
+}
+
+/* Plotly chart backgrounds */
+.js-plotly-plot .plotly .main-svg {
+    background: transparent !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #1a2a3a;
+}
+
+/* Metric overrides */
+[data-testid="stMetricValue"] {
+    font-family: 'Courier New', monospace;
+}
+
+/* Headers */
+h1, h2, h3 {
+    font-family: 'Courier New', Consolas, monospace;
+}
+
+/* Tab styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 2px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: #1a2332;
+    border-radius: 8px 8px 0 0;
+    border: 1px solid #2a3a4a;
+    border-bottom: none;
+    color: #8899aa;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #1f2d3d;
+    color: #ff6b35;
+    border-color: #ff6b35;
+}

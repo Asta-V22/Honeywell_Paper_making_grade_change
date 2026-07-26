@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated data & models (re-creatable via setup_and_train.py)
+data/generated/
+models/*.joblib
+models/shap_explainer.joblib
+models/correlation_db.json
+models/metrics.json
+models/feedback_log.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+*.log

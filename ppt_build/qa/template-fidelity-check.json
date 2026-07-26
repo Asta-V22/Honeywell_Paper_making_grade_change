@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-07-26T17:02:07.310Z",
+  "workspace": "F:\\Current_Project\\Paper-Making-Grade-Change Intelligence\\ppt_build",
+  "finalPptx": "F:\\Current_Project\\Paper-Making-Grade-Change Intelligence\\Grade_Change_Intelligence_Rudransh_Vatsa.pptx",
+  "starterPptx": "F:\\Current_Project\\Paper-Making-Grade-Change Intelligence\\ppt_build\\template-starter.pptx",
+  "mapPath": "F:\\Current_Project\\Paper-Making-Grade-Change Intelligence\\ppt_build\\template-frame-map.json",
+  "starterLayoutDir": "F:\\Current_Project\\Paper-Making-Grade-Change Intelligence\\ppt_build\\template-starter-layout",
+  "finalLayoutDir": "F:\\Current_Project\\Paper-Making-Grade-Change Intelligence\\ppt_build\\final-layout",
+  "editDir": "F:\\Current_Project\\Paper-Making-Grade-Change Intelligence\\ppt_build",
+  "issueCount": 0,
+  "issues": []
+}
